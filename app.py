@@ -79,7 +79,7 @@ elif selected_model == "Flower Recognition":
 
     load_model_app(
         MODEL_2_PATH,
-        "model_1",
+        "model_2",
         BASE_DIR / "PartB"
     )
 
@@ -87,6 +87,6 @@ else:
 
     load_model_app(
         MODEL_3_PATH,
-        "model_2",
+        "model_3",
         BASE_DIR / "PartC"
     )
